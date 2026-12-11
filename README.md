@@ -4,6 +4,15 @@
 
 **VisualSeek** is an educational CBIR application that retrieves similar images by comparing their visual features. It demonstrates image preprocessing, color and edge descriptors, SIFT keypoint matching, ranked similarity search, and performance comparisons in an interactive Streamlit UI.
 
+## Two implementations
+
+| Version | Purpose | Dataset | SURF |
+|---|---|---|---|
+| Streamlit application (repository root) | Interactive visual search | 30 synthetic images | Optional OpenCV SURF |
+| [Academic Jupyter notebook](notebooks/CBIR_Project.ipynb) | Algorithm experiments and explanations | 30 attributed photographs | Mahotas SURF |
+
+For the notebook, see [installation and dataset instructions](notebooks/README.md). Its original image files are not yet included; source URLs and licenses are recorded in [image_sources.csv](notebooks/image_sources.csv). Use a separate virtual environment for each implementation. Notebook outputs were cleared for publication; rerun locally after obtaining the images.
+
 ## Features
 
 - **Dataset:** 30 reproducible synthetic images across six visual families.
